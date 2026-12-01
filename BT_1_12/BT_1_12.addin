@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RevitAddIns>
   <AddIn Type="Command">
-    <Name>BT_1_12 - Export Wall Data</Name>
+    <Text>BT_1_12 - Export Column Data</Text>
     <Assembly>D:\LAPTRINHUNGDUNGTRONGBIM\Hello World\Hello-World\BT_1_12\bin\Debug\net10.0-windows\BT_1_12.dll</Assembly>
     <FullClassName>BT_1_12.Class1</FullClassName>
     <ClientId>b8f19c2a-7e44-4d21-9b5a-3c8e21a0f412</ClientId>
+    <VisibilityMode>AlwaysVisible</VisibilityMode>
     <VendorId>BIM_DEV</VendorId>
     <VendorDescription>BIM Application</VendorDescription>
   </AddIn>
